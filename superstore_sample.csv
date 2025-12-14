@@ -1,0 +1,5 @@
+Order ID,Order Date,Ship Date,Sales,Quantity,Discount,Profit,Category,Sub-Category,Region,Segment
+CA-2019-10001,1/5/2019,1/7/2019,261.96,2,0,41.91,Furniture,Chairs,West,Consumer
+CA-2019-10002,2/10/2019,2/12/2019,731.94,3,0.1,219.58,Technology,Phones,West,Corporate
+TX-2019-10003,2/15/2019,2/18/2019,14.62,2,0.2,-4,Office Supplies,Paper,Central,Home Office
+NY-2019-10004,3/1/2019,3/3/2019,957.58,5,0.15,150,Furniture,Bookcases,East,Consumer
